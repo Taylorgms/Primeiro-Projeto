@@ -1,0 +1,5 @@
+# Dados reais (banco e e-mail)
+Sistema/Conexao/config.local.php
+
+# Banco de dados
+*.sql
